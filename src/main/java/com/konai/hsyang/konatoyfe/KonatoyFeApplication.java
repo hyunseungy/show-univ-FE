@@ -34,19 +34,19 @@ public class KonatoyFeApplication {
 //
 //			WebClient webClient = webClientBuild.baseUrl("https://api.github.com").build();
 //
-//			Mono<GitHubRepository[]> reposMono = webClient.get().uri("/users/dev-hsyang/repos")
+//			Mono<GitHubRepository[]> reposMono = webClient.get().uri("/repos")
 //							.retrieve()
 //							.bodyToMono(GitHubRepository[].class);
 //
-//			Mono<GitHubCommit[]> commitsMono = webClient.get().uri("/repos/dev-hsyang/konatoy-FE/commits")
+//			Mono<GitHubCommit[]> commitsMono = webClient.get().uri("/repos/konatoy-FE/commits")
 //							.retrieve()
 //							.bodyToMono(GitHubCommit[].class);
 //
-//			Flux<GitHubRepository> reposFlux = webClient.get().uri("/users/dev-hsyang/repos")
+//			Flux<GitHubRepository> reposFlux = webClient.get().uri("/repos")
 //							.retrieve()
 //							.bodyToFlux(GitHubRepository.class);
 //
-//			Flux<GitHubCommit> commitsFlux = webClient.get().uri("/repos/dev-hsyang/konatoy-FE/commits")
+//			Flux<GitHubCommit> commitsFlux = webClient.get().uri("/repos/konatoy-FE/commits")
 //							.retrieve()
 //							.bodyToFlux(GitHubCommit.class);
 //			// Mono는 배열처럼 데이터를 묶음으로 받고, Flux는 배열안의 데이터를 한건씩을 ***stream으로 받는다.
